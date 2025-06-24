@@ -1,0 +1,1 @@
+This repository contains the source code of the following ciphers: AES, RC6, Serpent, Cha-Cha20, Simon, Speck, Twofish, along with a testing hardness (.ino file) for each cipher. The cipher folders with no MCU names indicate that cipher code will work on all MCUs. The cipher folders with MCU names indicate that cipher's code will only work on the named MCU in the folder name. 
