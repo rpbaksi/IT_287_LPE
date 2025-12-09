@@ -20,4 +20,5 @@ Higl-level structure for each 128-bit block:
 3. Cryptograpic core (16 rounds)
 * The main non-linear part of MARS.
 * Each round:
-  * ff
+  * Forms an intermediate value <strong>m = A + k1</strong> and rotates/multiplies <strong>A</strong> by another key <strong>k2</strong>
+  * Uses m to index a 
