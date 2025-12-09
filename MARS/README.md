@@ -19,6 +19,10 @@ The block passes through a series of data-dependent mixing operations.
    * The purpose is to quickly diffuse input differences and introduce nonlinearlity before the core rounds.
 3. Core Cryptographic Rounds <br>
 The core cryptographic rounds is a sequence of multiplicative and additive transformations, non-linear substitutions, and data-dependent rotations.
-   * dd
-   * 
+   * These rounds alternate how the internal words interact, ensuring that influence spreads across the entire block. 
+   * This stage provides the majority of MAR's security against differential, linear and algebraic attacks.
+4. Backward Mixing Layer
+A second mixing layer mirrors the forward mixing layer but is appled in reverse direction.
+   * This balances diffusion across the block, ensuring that every output bit depends on every input bit in a complex, non-linear way.
+5. 
     
