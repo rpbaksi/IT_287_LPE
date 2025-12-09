@@ -17,4 +17,8 @@ The plaintext block is first mixed with several subkeys derived from the user-su
 The block passes through a series of data-dependent mixing operations.
    * These operations use rotations, XORs, and S-box lookups.
    * The purpose is to quickly diffuse input differences and introduce nonlinearlity before the core rounds.
-3. Core Cryptographic Rounds
+3. Core Cryptographic Rounds <br>
+The core cryptographic rounds is a sequence of multiplicative and additive transformations, non-linear substitutions, and data-dependent rotations.
+   *dd
+   * 
+    
