@@ -7,7 +7,7 @@
 #include "mars.h"
 
 //change for bit testing (128, 192, 256)
-#define KEY_BITS 256
+#define KEY_BITS 128
 
 // 128-bit key
 #if KEY_BITS == 128
@@ -56,7 +56,7 @@ const uint8_t IV[MARS_BLOCK_SIZE] = {
 const char PLAINTEXT[] = "I am honored to be with you today at your commencement from one of the finest universities in the world. I never graduated from college. Truth be told, this is the closest I've ever gotten to a college graduation. Today I want to tell you three stories from my life. That's it. No big deal. Just three stories. The first story is about connecting the dots. I dropped out of Reed College after the first 6 months, but then stayed around as";
 
 // Number of CBC encrypt+decrypt iterations (CHANGE TO 1 MILLION)
-const uint32_t NUM_ITER = 1000UL;
+const uint32_t NUM_ITER = 1000000UL;
 
 static void printBlockHex(const uint8_t *data, size_t len) {
   for (size_t i = 0; i < len; ++i) {
