@@ -11,6 +11,10 @@ MARS is a hybrid design that combines the following:
 * Key whitening and nonlinear mixing layers
 
 Higl-level structure for each 128-bit block:
-1. Input whitening <br>
+1. Input Whitening <br>
 The plaintext block is first mixed with several subkeys derived from the user-supplied key. Whitening introduces early key dependence before any non-linear transformation occurs, making simple attacks more difficult. 
-2. Forward Mixing Layer
+2. Forward Mixing Layer <br>
+The block passes through a series of data-dependent mixing operations.
+* These operations use rotations, XORs, and S-box lookups.
+* The purpose is to quickly diffuse input differences and introduce nonlinearlity before the core rounds.
+3. Core Cryptographic Rounds
