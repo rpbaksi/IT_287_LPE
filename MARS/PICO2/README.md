@@ -1,5 +1,5 @@
-# Running the MARS Cipher on ESP32-C6
-This README provides instructions for setting up and running the MARS encryption benchmark on an ESP32-C6 Dev Module using the Arduino IDE. 
+# Running the MARS Cipher on Raspberry Pi Pico2W
+This README provides instructions for setting up and running the MARS encryption benchmark on the Raspberry Pi Pico2W using the Arduino IDE. 
 
 ## To run: 
 
