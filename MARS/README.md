@@ -15,6 +15,6 @@ Higl-level structure for each 128-bit block:
 The plaintext block is first mixed with several subkeys derived from the user-supplied key. Whitening introduces early key dependence before any non-linear transformation occurs, making simple attacks more difficult. 
 2. Forward Mixing Layer <br>
 The block passes through a series of data-dependent mixing operations.
-* These operations use rotations, XORs, and S-box lookups.
-* The purpose is to quickly diffuse input differences and introduce nonlinearlity before the core rounds.
+  * These operations use rotations, XORs, and S-box lookups.
+  * The purpose is to quickly diffuse input differences and introduce nonlinearlity before the core rounds.
 3. Core Cryptographic Rounds
