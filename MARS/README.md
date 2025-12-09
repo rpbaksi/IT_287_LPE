@@ -13,15 +13,15 @@ MARS is a hybrid design that combines the following:
 ### Higl-level structure for each 128-bit block:
 1. <strong>Input Whitening</strong> <br>
 The plaintext block is first mixed with several subkeys derived from the user-supplied key. Whitening introduces early key dependence before any non-linear transformation occurs, making simple attacks more difficult.
-2. <strong>Forward Mixing Layer</strong> <br>
+2. <strong>Forward Mixing Layer (8 rounds)</strong> <br>
 The block passes through a series of data-dependent mixing operations.
    * These operations use rotations, XORs, and S-box lookups.
    * The purpose is to quickly diffuse input differences and introduce nonlinearlity before the core rounds.
-3. <strong>Core Cryptographic Rounds</strong> <br>
+3. <strong>Core Cryptographic Rounds (16 rounds)</strong> <br>
 The core cryptographic rounds is a sequence of multiplicative and additive transformations, non-linear substitutions, and data-dependent rotations.
    * These rounds alternate how the internal words interact, ensuring that influence spreads across the entire block. 
    * This stage provides the majority of MAR's security against differential, linear and algebraic attacks.
-4. <strong>Backward Mixing Layer</strong> <br>
+4. <strong>Backward Mixing Layer (8 rounds)</strong> <br>
 A second mixing layer mirrors the forward mixing layer but is appled in reverse direction.
    * This balances diffusion across the block, ensuring that every output bit depends on every input bit in a complex, non-linear way.
 5. <strong>Output Whitening</strong> <br>
