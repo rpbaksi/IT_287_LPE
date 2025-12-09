@@ -1,4 +1,7 @@
-To run: 
+# Running the MARS Cipher on STM32 (Nucleo L432KC)
+This README provides instructions for setting up and running the MARS encryption benchmark on an STM32 Nucleo L432KC board using the Arduino IDE. 
+
+## To run: 
 
 Place all files in same directory
 
@@ -13,10 +16,10 @@ Format the Arduino IDE to the following:
 8. Tools -> USB speed (if available): -> Low/Full Speed
 
 Customizing the Benchmark
-To test different key sizes:
-Edit the .ino file and modify the following line: 
-#define KEY_BITS x
-Replace x with your desired size (supports 128, 192, 256)
+To test different key sizes: <br>
+Edit the .ino file and modify the following line: <br>
+#define KEY_BITS x <br>
+Replace x with your desired size (supports 128, 192, 256)<br>
 
 To change iteration number
 Edit the .ino and update the following line: 
