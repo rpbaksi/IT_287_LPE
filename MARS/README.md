@@ -33,6 +33,14 @@ Encryption and decryption share the same overall structure, with the mixing and 
 ### Key Schedule Overview
 MARS does not regenerate S-boxes based on they key. Instead, it uses a fixed, 512-entry S-box defined by the designers. 
 <br>
-Key dependence is introduced through a multi-stage key schedule:
-* The user key 
+<br>Key dependence is introduced through a multi-stage key schedule:
+* The user key is expanded into 40 internal subkeys.
+* The expansion process includes:
+   * Linear transformations
+   * Rotational diffusion steps
+   * Nonlinear S-box-based "stirring rounds"
+   * Additional masking adjustments to enforece structure on certain subkeys
+This multi-layer schedule ensures that:
+* Small changes in the key produce large, unpredictable changes in subkeys
+* The expanded key heavily influences every stage of encryption and decrpytion
 
