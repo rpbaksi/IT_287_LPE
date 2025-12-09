@@ -12,7 +12,7 @@ MARS is a hybrid design that combines the following:
 
 Higl-level structure for each 128-bit block:
 1. Input whitening
-* The 128-bit plaintext block is split into four 32-bit words
-* Each word is added (32-bit modular addition) to a corresponding subkey
+  * The 128-bit plaintext block is split into four 32-bit words
+  * Each word is added (32-bit modular addition) to a corresponding subkey
 2. Forward mixing
 * 
