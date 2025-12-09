@@ -14,6 +14,7 @@ Format the Arduino IDE to the following:
 6. Tools -> USB support (if available) -> None
 7. Tools -> U(S)ART support -> Enabled (generic 'Serial')
 8. Tools -> USB speed (if available): -> Low/Full Speed
+9. Serial Monitor -> 115200 baud
 
 ## Customizing the Benchmark
 ### To test different key sizes: <br>
