@@ -29,4 +29,10 @@ The transformed block is mixed again with another set of key-derived values befo
    * This final layer prevents attackers from isolating the effect of the main round function.
 <br>
 Encryption and decryption share the same overall structure, with the mixing and core operations inverted and applied in reverse order. 
-    
+
+### Key Schedule Overview
+MARS does not regenerate S-boxes based on they key. Instead, it uses a fixed, 512-entry S-box defined by the designers. 
+<br>
+Key dependence is introduced through a multi-stage key schedule:
+* The user key 
+
